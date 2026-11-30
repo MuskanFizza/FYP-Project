@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "C:/Users/LENOVO/develop/FYP Project/malka/windows",
+    "python.analysis.extraPaths": [
+        "./backend/app"
+    ]
+}
